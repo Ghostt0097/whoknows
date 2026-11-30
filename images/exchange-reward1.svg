@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" role="img" aria-labelledby="title desc">
+  <title id="title">Penukaran sembilan cup</title>
+  <desc id="desc">Sembilan kemasan cup bersih ditukarkan menjadi satu cup Whoknows.</desc>
+  <defs>
+    <linearGradient id="cupFill" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#dce7df"/>
+      <stop offset=".48" stop-color="#fff"/>
+      <stop offset="1" stop-color="#c4d5ca"/>
+    </linearGradient>
+    <linearGradient id="drinkFill" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#f3d996"/>
+      <stop offset="1" stop-color="#d3a950"/>
+    </linearGradient>
+    <filter id="shadow" x="-.3" y="-.2" width="1.6" height="1.6">
+      <feDropShadow dx="0" dy="14" stdDeviation="13" flood-color="#23392f" flood-opacity=".16"/>
+    </filter>
+    <g id="smallCup" filter="url(#shadow)">
+      <path d="M0 5h74l-10 91q-27 10-54 0z" fill="url(#cupFill)" stroke="#a9bcb0" stroke-width="2"/>
+      <ellipse cx="37" cy="6" rx="39" ry="9" fill="#fff" stroke="#a9bcb0" stroke-width="2"/>
+      <path d="M18 45h38" stroke="#d7e2da" stroke-width="2"/>
+      <circle cx="37" cy="65" r="7" fill="#e43f3d"/>
+    </g>
+  </defs>
+  <path d="M124 73c104-72 321-72 425 7 91 69 126 197 79 298-47 99-164 145-287 123C190 479 73 407 52 299 32 199 58 122 124 73z" fill="#e8efe7"/>
+  <path d="M118 385c78 53 162 71 252 58" fill="none" stroke="#9ab39e" stroke-width="3" stroke-dasharray="5 10"/>
+  <g transform="translate(98 115) scale(.72)">
+    <use href="#smallCup" x="0" y="0"/>
+    <use href="#smallCup" x="104" y="0"/>
+    <use href="#smallCup" x="208" y="0"/>
+    <use href="#smallCup" x="0" y="130"/>
+    <use href="#smallCup" x="104" y="130"/>
+    <use href="#smallCup" x="208" y="130"/>
+    <use href="#smallCup" x="0" y="260"/>
+    <use href="#smallCup" x="104" y="260"/>
+    <use href="#smallCup" x="208" y="260"/>
+  </g>
+  <circle cx="361" cy="260" r="38" fill="#fff"/>
+  <path d="M342 260h36m-12-13 13 13-13 13" fill="none" stroke="#4b7158" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(445 109) scale(1.02)" filter="url(#shadow)">
+    <path d="M0 31h156l-23 291q-55 18-110 0z" fill="url(#cupFill)" stroke="#a9bcb0" stroke-width="3"/>
+    <ellipse cx="78" cy="32" rx="80" ry="16" fill="#fff" stroke="#a9bcb0" stroke-width="3"/>
+    <path d="M12 98h132v222q-65 15-130 1z" fill="url(#drinkFill)" opacity=".8"/>
+    <ellipse cx="78" cy="98" rx="66" ry="9" fill="#fff2c9" opacity=".8"/>
+    <path d="M115 28 130-4" stroke="#678374" stroke-width="9" stroke-linecap="round"/>
+    <text x="78" y="192" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="21" font-weight="800" fill="#1f3028">whoknows</text>
+    <circle cx="78" cy="229" r="19" fill="#e43f3d"/>
+    <path d="M72 229h12m-6-6v12" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <g font-family="Manrope,Arial,sans-serif" font-weight="800" text-anchor="middle">
+    <text x="208" y="459" font-size="14" letter-spacing="2" fill="#65776a">9 CUP BERSIH</text>
+    <text x="526" y="459" font-size="14" letter-spacing="2" fill="#65776a">1 CUP WHOKNOWS</text>
+  </g>
+</svg>

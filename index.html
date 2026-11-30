@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+  <title>Whoknows — Informasi Gizi</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body class="bg-white text-neutral-950">
+  <header class="site-header sticky top-0 z-50 border-b border-neutral-100 bg-white/95 backdrop-blur-md">
+    <div class="mx-auto flex h-[78px] max-w-[1280px] items-center justify-between px-5 lg:px-8">
+      <a href="index.html" class="brand" aria-label="Whoknows Beranda">
+        <svg viewBox="0 0 180 42" role="img" aria-label="Whoknows">
+          <text x="2" y="31" font-family="Manrope, sans-serif" font-size="30" font-weight="800">whoknows?</text>
+        </svg>
+      </a>
+
+      <nav class="hidden items-center gap-9 lg:flex" aria-label="Navigasi utama">
+        <a class="nav-link active" href="index.html">Informasi Gizi</a>
+        <a class="nav-link" href="penukaran.html">Tukar 9 Cup</a>
+      </nav>
+
+      <a href="preorder.html" class="cta-button hidden sm:inline-flex">Pre Order</a>
+
+      <button id="menuButton" class="menu-button lg:hidden" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Buka menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <nav id="mobileMenu" class="mobile-menu lg:hidden" aria-label="Navigasi mobile">
+      <a class="active" href="index.html">Informasi Gizi</a>
+      <a href="penukaran.html">Tukar 9 Cup</a>
+      <a href="preorder.html">Pre-Order</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-section overflow-hidden">
+      <div class="mx-auto grid min-h-[620px] max-w-[1280px] items-center gap-8 px-5 py-16 md:grid-cols-[1fr_0.95fr] lg:px-8 lg:py-20">
+        <div class="relative z-10 max-w-xl">
+          <p class="eyebrow">WHOKNOWS DRINK SERIES</p>
+          <h1 class="mt-5 text-[48px] font-extrabold leading-[0.98] tracking-normal sm:text-[68px] lg:text-[86px]">
+            Tebak Rasanya.<br>Rasain kejutannya.
+          </h1>
+          <p class="mt-7 max-w-md text-base leading-7 text-neutral-600 sm:text-lg">
+           Minuman penyegar dengan sensasi kejutan rasa.
+          </p>
+          <a class="hero-order-link" href="preorder.html">Lihat Pre-Order <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <div class="product-stage" aria-label="Gambar produk Whoknows">
+          <img class="product-image" src="./images/whoknows-cup.svg" alt="Produk minuman cup Whoknows">
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-white px-5 py-20 lg:px-8 lg:py-28">
+      <div class="mx-auto max-w-[1280px]">
+        <div class="grid gap-12 lg:grid-cols-[1.35fr_0.65fr] lg:gap-16">
+          <div>
+            <p class="section-label">Informasi Produk</p>
+            <h2 class="mt-3 text-4xl font-extrabold tracking-normal sm:text-5xl">Informasi Nilai Gizi</h2>
+
+            <div class="nutrition-card mt-8 overflow-hidden">
+              <table class="nutrition-table w-full" aria-label="Tabel informasi nilai gizi">
+                <thead>
+                  <tr>
+                    <th class="w-[68%]">Isi Per Sajian</th>
+                    <th>Whoknows Cup</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><th scope="row">Takaran Saji</th><td id="nutrition-serving">0 ml</td></tr>
+                  <tr><th scope="row">Energi Total</th><td id="nutrition-energy">70 kkal</td></tr>
+                  <tr><th scope="row">Lemak Total</th><td id="nutrition-fat">0 g</td></tr>
+                  <tr><th scope="row">Protein</th><td id="nutrition-protein">0 g</td></tr>
+                  <tr><th scope="row">Karbohidrat Total</th><td id="nutrition-carbs">17 g</td></tr>
+                  <tr><th scope="row">Gula</th><td id="nutrition-sugar">0 g</td></tr>
+                  <tr><th scope="row">Natrium</th><td id="nutrition-sodium">0 mg</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <aside class="lg:pt-11">
+            <div class="info-box">
+              <h3>Komposisi</h3>
+              <p id="compositionText">
+                • Air Putih<br>
+                • Pemanis stevia, rendah kalori<br>
+                • Garam, memberikan rasa lembut, gurih halus, dan sensasi segar yang cepat menghilangkan dahaga<br>
+                • Esens &amp; perisa<br>
+                • Toping jeli tawar bening dan biji selasih
+              </p>
+            </div>
+            <!-- <div class="allergen-box">
+              <div class="allergen-icon" aria-hidden="true">!</div>
+              <div>
+                <h3>Peringatan Alergen</h3>
+                <p id="allergenText">Periksa sensitivitas terhadap biji selasih. Diproduksi di fasilitas yang juga dapat memproses susu, kedelai, dan produk berbasis gandum.</p>
+              </div>
+            </div> -->
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefit-section px-5 py-20 lg:px-8 lg:py-24">
+      <div class="mx-auto max-w-[1280px]">
+        <div class="benefit-intro">
+          <p class="section-label">Lebih dari sekadar segar</p>
+          <h2>Rasa yang seru,<br>pilihan yang lebih ringan.</h2>
+          <p>Kenali bahan dan tekstur yang membuat setiap tegukan Whoknows terasa berbeda.</p>
+        </div>
+        <div class="benefit-grid">
+          <article class="benefit-item">
+            <span class="benefit-number">01</span>
+            <h3>Pemanis Stevia</h3>
+            <p>Menggunakan stevia sebagai pemanis rendah kalori untuk menghadirkan rasa manis yang lebih ringan.</p>
+          </article>
+          <article class="benefit-item">
+            <span class="benefit-number">02</span>
+            <h3>Jelly Plain</h3>
+            <p>Jelly bening memberi tekstur kenyal yang menyenangkan, dengan kalori yang bergantung pada takaran dan resep akhir.</p>
+          </article>
+          <article class="benefit-item">
+            <span class="benefit-number">03</span>
+            <h3>Biji Selasih</h3>
+            <p>Biji selasih mengandung serat larut dan senyawa antioksidan. Seratnya menyerap air dan mengembang, memberi tekstur khas serta membantu menghadirkan sensasi kenyang lebih lama.</p>
+          </article>
+          <article class="benefit-item">
+            <span class="benefit-number">04</span>
+            <h3>Kejutan Perisa</h3>
+            <p>Menghadirkan karakter rasa buah yang unik dalam minuman yang tetap menyegarkan.</p>
+          </article>
+        </div>
+        <p class="benefit-note">Who Knows? memadukan rasa, tekstur, dan pilihan bahan untuk pengalaman minum yang menyenangkan dan tidak membosankan.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="mx-auto max-w-[1280px] px-5 py-12 lg:px-8 lg:py-16">
+      <div class="flex items-center justify-between">
+        <a href="index.html" class="footer-brand" aria-label="Whoknows Beranda">
+          <svg viewBox="0 0 180 42" role="img" aria-label="Whoknows">
+            <text x="2" y="31" font-family="Manrope, sans-serif" font-size="30" font-weight="800" fill="white">whoknows?</text>
+          </svg>
+        </a>
+        <button class="location-badge" type="button"><span class="location-dot"></span>Indonesia <span aria-hidden="true">⌄</span></button>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <div class="grid gap-10 md:grid-cols-3">
+        <div>
+          <h3 class="footer-heading">Navigasi</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Informasi Gizi</a></li>
+            <li><a href="penukaran.html">Tukar 9 Cup</a></li>
+            <li><a href="preorder.html">Pre-Order</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Temukan Kami</h3>
+          <ul class="footer-links">
+            <li><a href="https://maps.app.goo.gl/uJTsEtHahi2xCjCP6" target="_blank" rel="noopener noreferrer">Drop-Point Surabaya ↗</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Ikuti Kami</h3>
+          <div class="social-links">
+            <a href="https://www.instagram.com/kalriefhi?gwpx=bTAya3I3cG96YTYw" aria-label="Instagram" title="Instagram">
+              <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg>
+            </a>
+            <a href="https://www.tiktok.com/@_n_i_e_l_d_?_r=1&_t=ZS-9Bq9zV8F48P" aria-label="TikTok" title="TikTok">
+              <svg viewBox="0 0 24 24"><path d="M14 3v11.2a4.2 4.2 0 1 1-3-4v3.1a1.3 1.3 0 1 0 .9 1.2V3h2.1a5 5 0 0 0 4 4V9a7.8 7.8 0 0 1-4-1.2V3z"></path></svg>
+            </a>
+            <a href="https://x.com/friekaru" aria-label="X" title="X">
+              <svg viewBox="0 0 24 24"><path d="M5 4l14 16M19 4L5 20"></path></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="copyright">© 2026 Whoknows. Hak cipta dilindungi.</div>
+    </div>
+  </footer>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>
